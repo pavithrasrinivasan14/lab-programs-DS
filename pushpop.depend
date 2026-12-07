@@ -1,0 +1,10 @@
+# depslib dependency file v1.0
+1743445502 source:c:\users\admin\desktop\wn25cs168\pushpop\main.c
+	<stdio.h>
+	<stdlib.h>
+
+1790568291 source:c:\users\admin\desktop\wn25cs168\pushpop\proj 1.c
+	<stdio.h>
+	<stdlib.h>
+	<process.h>
+

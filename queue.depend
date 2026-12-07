@@ -1,0 +1,9 @@
+# depslib dependency file v1.0
+1793591376 source:c:\users\admin\desktop\wn25cs168\queue\main.c
+	<stdio.h>
+
+1793591303 source:c:\users\admin\desktop\wn25cs168\queue\singluar.c
+	<stdio.h>
+
+1793591350 source:c:\users\admin\desktop\wn25cs168\queue\circular.c
+
